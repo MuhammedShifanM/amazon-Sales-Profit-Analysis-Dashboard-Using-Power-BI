@@ -54,3 +54,5 @@ This project focuses on analyzing Amazon sales data using Power BI to generate i
 
 # Conclusion
 This project demonstrates the use of Power BI for transforming raw sales data into meaningful business insights through interactive dashboards and visual reports. It highlights practical applications of business intelligence tools in sales monitoring, performance tracking, and strategic decision-making.
+
+![Nmap scan](https://github.com/MuhammedShifanM/amazon-Sales-Profit-Analysis-Dashboard-Using-Power-BI/blob/main/Screenshot%202026-05-14%20151241.png)
